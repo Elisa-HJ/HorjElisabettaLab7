@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HorjElisabettaLab7.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Image 
+                Source="imag_main.jpg"
+                HeightRequest="200"
+                Aspect="AspectFit"
+                SemanticProperties.Description="Floral art" />
+
+            <Label 
+                Text="“Cea mai bună versiune a ta începe atunci când alegi să crești.”"
+                FontSize="24"
+                TextColor="#3A3A3A"
+                HorizontalTextAlignment="Center"
+                Margin="10,20"/>
+
+            <Label
+                Text="Bine ai venit în aplicație"
+                FontAttributes="Bold"
+                FontSize="20"
+                HorizontalOptions="Center" />
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Apasă aici"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
